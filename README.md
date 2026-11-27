@@ -1,4 +1,4 @@
-# uxspot-io
+# UXSpot
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-uxspot-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://uxspot.io/
+UXSpot is a free, independent UX reference and toolkit offering a structured curriculum, interactive checklists, a plain‑English glossary, curated tools, a daily Spot Check game, a Figma plugin, and an MCP server that lets AI assistants query the UX knowledge base. Founded by product designer Soufiane Chraibi in 2021, the site provides open‑source resources and aims to help designers learn fundamentals and work faster.
+
+**Areas:** UX · Design · Tools · Education · OpenSource
+
+## UXSpot on APIs.io
+
+Everything profiled for UXSpot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uxspot-io/](https://apis.io/providers/uxspot-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [UXSpot MCP](https://apis.io/apis/uxspot-io/uxspot-mcp/) — MCP server providing AI assistants access to the UX knowledge base.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UXSpot Domain Security](https://apis.io/security/uxspot-io/uxspot-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://uxspot.io/)
+- [Getting started](https://uxspot.io/about)
+- [API reference](https://uxspot.io/mcp-server)
+- [Changelog](https://uxspot.io/changelog)
+- [Terms of service](https://uxspot.io/terms)
+- [Privacy policy](https://uxspot.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 13.9** — emerging · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 4.1** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uxspot-io/](https://apis.io/providers/uxspot-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UXSpot: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uxspot-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
